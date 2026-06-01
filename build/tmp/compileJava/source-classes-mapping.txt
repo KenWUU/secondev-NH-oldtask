@@ -1,0 +1,17 @@
+com/weaver/seconddev/nh/oldtask/util/TaskIdMappingUtil.java
+ com.weaver.seconddev.nh.oldtask.util.TaskIdMappingUtil
+com/weaver/seconddev/nh/oldtask/util/SqlServerJdbcUtil.java
+ com.weaver.seconddev.nh.oldtask.util.SqlServerJdbcUtil
+com/weaver/seconddev/nh/oldtask/util/OpenApiUtil.java
+ com.weaver.seconddev.nh.oldtask.util.OpenApiUtil
+com/weaver/seconddev/nh/oldtask/cron/OldDataCron.java
+ com.weaver.seconddev.nh.oldtask.cron.OldDataCron
+com/weaver/seconddev/nh/oldtask/Demo.java
+ com.weaver.seconddev.nh.oldtask.Demo
+com/weaver/seconddev/nh/oldtask/Demo2.java
+ com.weaver.seconddev.nh.oldtask.Demo2
+com/weaver/seconddev/nh/oldtask/util/OldTaskSyncUtil.java
+ com.weaver.seconddev.nh.oldtask.util.OldTaskSyncUtil
+ com.weaver.seconddev.nh.oldtask.util.OldTaskSyncUtil$AttachmentFetchResult
+com/weaver/seconddev/nh/oldtask/util/SnowflakeIdUtil.java
+ com.weaver.seconddev.nh.oldtask.util.SnowflakeIdUtil
