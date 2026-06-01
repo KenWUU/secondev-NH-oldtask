@@ -342,6 +342,8 @@ public class OldTaskSyncUtil {
 
 
                     String uploadResp = openApiUtil.upload(accessToken, Host, ATTACHMENT_NAME, base64, uploadUserId,ATTACHMENT_SIZE,contentType);
+                    String fileId = parseUploadFileId(uploadResp);
+                    System.out.println("upload fileid  " + fileId);
                     System.out.println("upload 响应  " + uploadResp);
                 }
             }
@@ -355,6 +357,26 @@ public class OldTaskSyncUtil {
 
     /**
      * 根据文件名（含扩展名）获取 MIME 类型，用于 upload 的 contentType。
+     */
+    /**
+     * Parse fileid from upload response data.
+     */
+    public static String parseUploadFileId(String uploadResp) {
+        if (uploadResp == null || uploadResp.trim().isEmpty()) {
+            return "";
+        }
+        try {
+            JSONObject root = JSONObject.parseObject(uploadResp);
+            JSONObject data = root.getJSONObject("data");
+            return data == null ? "" : Util.null2String(data.getString("fileid"));
+        } catch (Exception e) {
+            System.out.println("parse upload fileid failed: " + e.getMessage());
+            return "";
+        }
+    }
+
+    /**
+     * Get MIME type by file name.
      */
     public static String getContentTypeByFileName(String fileName) {
         if (fileName == null || fileName.trim().isEmpty()) {
